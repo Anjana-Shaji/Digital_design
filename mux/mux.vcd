@@ -1,0 +1,60 @@
+$date
+	Sat Dec 19 21:03:45 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_mux $end
+$var wire 1 ! e $end
+$var reg 1 " a $end
+$var reg 1 # b $end
+$var reg 1 $ c $end
+$var reg 1 % d $end
+$var reg 1 & expected $end
+$var reg 2 ' sel [1:0] $end
+$scope module dut $end
+$var wire 1 " a $end
+$var wire 1 # b $end
+$var wire 1 $ c $end
+$var wire 1 % d $end
+$var wire 2 ( sel [1:0] $end
+$var reg 1 ! e $end
+$upscope $end
+$scope begin $ivl_for_loop0 $end
+$var integer 32 ) i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 )
+b0 (
+b0 '
+x&
+1%
+1$
+1#
+1"
+1!
+$end
+#10000
+b1 '
+b1 (
+b1 )
+1&
+#20000
+b10 '
+b10 (
+b10 )
+#30000
+b11 '
+b11 (
+b11 )
+#40000
+b100 )
