@@ -1,0 +1,295 @@
+$date
+	Sat Dec 19 19:42:54 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_fa_ha $end
+$var wire 1 ! sum $end
+$var wire 1 " carry $end
+$var reg 1 # a $end
+$var reg 1 $ b $end
+$var reg 1 % c $end
+$scope module dut $end
+$var wire 1 # a $end
+$var wire 1 $ b $end
+$var wire 1 % c $end
+$var wire 1 " carry $end
+$var wire 1 & sum_wire $end
+$var wire 1 ! sum $end
+$var wire 1 ' c2 $end
+$var wire 1 ( c1 $end
+$scope module dut1 $end
+$var wire 1 # a $end
+$var wire 1 $ b $end
+$var wire 1 ( c $end
+$var wire 1 & sum $end
+$upscope $end
+$scope module dut2 $end
+$var wire 1 & a $end
+$var wire 1 % b $end
+$var wire 1 ' c $end
+$var wire 1 ! sum $end
+$upscope $end
+$upscope $end
+$scope begin $ivl_for_loop0 $end
+$var integer 32 ) i [31:0] $end
+$upscope $end
+$upscope $end
+$scope module tb_full_adder $end
+$var wire 1 * sum $end
+$var wire 1 + carry $end
+$var reg 1 , a $end
+$var reg 1 - b $end
+$var reg 1 . c $end
+$scope module dut $end
+$var wire 1 , a $end
+$var wire 1 - b $end
+$var wire 1 . c $end
+$var wire 1 + carry $end
+$var wire 1 * sum $end
+$upscope $end
+$scope begin $ivl_for_loop1 $end
+$var integer 32 / i [31:0] $end
+$upscope $end
+$upscope $end
+$scope module tb_parallel_adder $end
+$var wire 4 0 sum [3:0] $end
+$var wire 1 1 cout $end
+$var reg 4 2 a [3:0] $end
+$var reg 4 3 b [3:0] $end
+$var reg 1 4 cin $end
+$var reg 5 5 expected [4:0] $end
+$scope module dut $end
+$var wire 4 6 a [3:0] $end
+$var wire 4 7 b [3:0] $end
+$var wire 1 4 cin $end
+$var wire 1 1 cout $end
+$var wire 4 8 sum [3:0] $end
+$var wire 1 9 c3 $end
+$var wire 1 : c2 $end
+$var wire 1 ; c1 $end
+$var wire 1 < c0 $end
+$scope module uut0 $end
+$var wire 1 = a $end
+$var wire 1 > b $end
+$var wire 1 4 c $end
+$var wire 1 < carry $end
+$var wire 1 ? sum $end
+$upscope $end
+$scope module uut1 $end
+$var wire 1 @ a $end
+$var wire 1 A b $end
+$var wire 1 < c $end
+$var wire 1 ; carry $end
+$var wire 1 B sum $end
+$upscope $end
+$scope module uut2 $end
+$var wire 1 C a $end
+$var wire 1 D b $end
+$var wire 1 ; c $end
+$var wire 1 : carry $end
+$var wire 1 E sum $end
+$upscope $end
+$scope module uut3 $end
+$var wire 1 F a $end
+$var wire 1 G b $end
+$var wire 1 : c $end
+$var wire 1 9 carry $end
+$var wire 1 H sum $end
+$upscope $end
+$upscope $end
+$scope begin $ivl_for_loop2 $end
+$var integer 32 I i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 I
+0H
+0G
+0F
+0E
+0D
+0C
+0B
+0A
+0@
+0?
+0>
+0=
+0<
+0;
+0:
+09
+b0 8
+b0 7
+b0 6
+bx 5
+04
+b0 3
+b0 2
+01
+b0 0
+b0 /
+0.
+0-
+0,
+0+
+0*
+b0 )
+0(
+0'
+0&
+0%
+0$
+0#
+0"
+0!
+$end
+#10000
+b1 0
+b1 8
+1?
+1>
+1*
+1!
+b1 3
+b1 7
+b1 I
+b0 5
+1.
+b1 /
+1%
+b1 )
+#20000
+0?
+b10 0
+b10 8
+1B
+0>
+1A
+1*
+1&
+1!
+b10 3
+b10 7
+b10 I
+b1 5
+1-
+0.
+b10 /
+1$
+0%
+b10 )
+#30000
+b11 0
+b11 8
+1?
+1+
+1"
+1>
+0*
+0!
+1'
+b11 3
+b11 7
+b11 I
+b10 5
+1.
+b11 /
+1%
+b11 )
+#40000
+0?
+0B
+b100 0
+b100 8
+1E
+0+
+0"
+0>
+0A
+1D
+1*
+1!
+0'
+b100 3
+b100 7
+b100 I
+b11 5
+1,
+0-
+0.
+b100 /
+1#
+0$
+0%
+b100 )
+#50000
+b101 0
+b101 8
+1?
+1+
+1"
+1>
+0*
+0!
+1'
+b101 3
+b101 7
+b101 I
+b100 5
+1.
+b101 /
+1%
+b101 )
+#60000
+0?
+b110 0
+b110 8
+1B
+1+
+0>
+1A
+0*
+0&
+1(
+0!
+0'
+b110 3
+b110 7
+b110 I
+b101 5
+1-
+0.
+b110 /
+1$
+0%
+b110 )
+#70000
+b111 0
+b111 8
+1?
+1>
+1*
+1!
+b111 3
+b111 7
+b111 I
+b110 5
+1.
+b111 /
+1%
+b111 )
+#80000
+b111 5
+b1000 /
+b1000 )
