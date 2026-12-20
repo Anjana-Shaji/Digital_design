@@ -1,0 +1,20 @@
+93. Printing statistics.
+
+=== even_parity ===
+
+   Number of wires:                  4
+   Number of wire bits:              7
+   Number of public wires:           2
+   Number of public wire bits:       5
+   Number of ports:                  2
+   Number of port bits:              5
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $_XNOR_                         2
+     $_XOR_                          1
+
+   Area for cell type $_XOR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+

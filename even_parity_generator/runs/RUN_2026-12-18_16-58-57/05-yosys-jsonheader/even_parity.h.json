@@ -1,0 +1,126 @@
+{
+  "creator": "Yosys 0.46 (git sha1 e97731b9dda91fa5fa53ed87df7c34163ba59a41, clang++ 17.0.6 -fPIC -O3)",
+  "modules": {
+    "even_parity": {
+      "attributes": {
+        "hdlname": "even_parity",
+        "top": "00000000000000000000000000000001",
+        "src": "/home/anjanashaji2001/designs/even_parity_generator/rtl/even_parity.sv:1.1-7.10"
+      },
+      "ports": {
+        "a": {
+          "direction": "input",
+          "bits": [ 2, 3, 4, 5 ]
+        },
+        "out": {
+          "direction": "output",
+          "bits": [ 6 ]
+        }
+      },
+      "cells": {
+        "$xor$/home/anjanashaji2001/designs/even_parity_generator/rtl/even_parity.sv:5$1": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/anjanashaji2001/designs/even_parity_generator/rtl/even_parity.sv:5.14-5.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 3 ],
+            "Y": [ 7 ]
+          }
+        },
+        "$xor$/home/anjanashaji2001/designs/even_parity_generator/rtl/even_parity.sv:5$2": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/anjanashaji2001/designs/even_parity_generator/rtl/even_parity.sv:5.14-5.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7 ],
+            "B": [ 4 ],
+            "Y": [ 8 ]
+          }
+        },
+        "$xor$/home/anjanashaji2001/designs/even_parity_generator/rtl/even_parity.sv:5$3": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/anjanashaji2001/designs/even_parity_generator/rtl/even_parity.sv:5.14-5.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8 ],
+            "B": [ 5 ],
+            "Y": [ 6 ]
+          }
+        }
+      },
+      "netnames": {
+        "$xor$/home/anjanashaji2001/designs/even_parity_generator/rtl/even_parity.sv:5$1_Y": {
+          "hide_name": 1,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "/home/anjanashaji2001/designs/even_parity_generator/rtl/even_parity.sv:5.14-5.24"
+          }
+        },
+        "$xor$/home/anjanashaji2001/designs/even_parity_generator/rtl/even_parity.sv:5$2_Y": {
+          "hide_name": 1,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "/home/anjanashaji2001/designs/even_parity_generator/rtl/even_parity.sv:5.14-5.31"
+          }
+        },
+        "a": {
+          "hide_name": 0,
+          "bits": [ 2, 3, 4, 5 ],
+          "attributes": {
+            "src": "/home/anjanashaji2001/designs/even_parity_generator/rtl/even_parity.sv:2.18-2.19"
+          }
+        },
+        "out": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "/home/anjanashaji2001/designs/even_parity_generator/rtl/even_parity.sv:3.15-3.18"
+          }
+        }
+      }
+    }
+  }
+}

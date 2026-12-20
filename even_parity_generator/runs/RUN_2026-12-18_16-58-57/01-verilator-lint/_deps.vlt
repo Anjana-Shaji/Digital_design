@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/anjanashaji2001/designs/even_parity_generator/runs/RUN_2026-12-18_16-58-57/tmp/0753c715b12641ccbf18af5395464bbd.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/anjanashaji2001/designs/even_parity_generator/runs/RUN_2026-12-18_16-58-57/tmp/0753c715b12641ccbf18af5395464bbd.bb.v"

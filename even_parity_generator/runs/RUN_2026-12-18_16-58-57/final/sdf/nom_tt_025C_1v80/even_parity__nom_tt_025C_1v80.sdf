@@ -1,0 +1,114 @@
+(DELAYFILE
+ (SDFVERSION "3.0")
+ (DESIGN "even_parity")
+ (DATE "Fri Dec 18 16:59:42 2026")
+ (VENDOR "Parallax")
+ (PROGRAM "STA")
+ (VERSION "2.6.0")
+ (DIVIDER .)
+ (VOLTAGE 1.800::1.800)
+ (PROCESS "1.000::1.000")
+ (TEMPERATURE 25.000::25.000)
+ (TIMESCALE 1ns)
+ (CELL
+  (CELLTYPE "even_parity")
+  (INSTANCE)
+  (DELAY
+   (ABSOLUTE
+    (INTERCONNECT a[3] input4.A (0.010:0.010:0.010) (0.004:0.004:0.004))
+    (INTERCONNECT a[2] input3.A (0.011:0.011:0.011) (0.004:0.004:0.004))
+    (INTERCONNECT a[1] input2.A (0.010:0.010:0.010) (0.004:0.004:0.004))
+    (INTERCONNECT a[0] input1.A (0.010:0.010:0.010) (0.004:0.004:0.004))
+    (INTERCONNECT _2_.Y _4_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _3_.X _4_.B (0.001:0.001:0.001) (0.000:0.000:0.000))
+    (INTERCONNECT _4_.Y output5.A (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT input1.X _3_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT input2.X _3_.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT input3.X _2_.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT input4.X _2_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT output5.X out (0.001:0.001:0.001) (0.001:0.001:0.001))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__xnor2_2")
+  (INSTANCE _2_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.175:0.175:0.175) (0.178:0.178:0.178))
+    (IOPATH A Y (0.269:0.269:0.269) (0.125:0.125:0.125))
+    (IOPATH B Y (0.170:0.170:0.170) (0.172:0.172:0.172))
+    (IOPATH B Y (0.243:0.243:0.243) (0.115:0.115:0.115))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__xor2_2")
+  (INSTANCE _3_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.253:0.253:0.253) (0.121:0.121:0.121))
+    (IOPATH A X (0.239:0.239:0.239) (0.205:0.205:0.205))
+    (IOPATH B X (0.226:0.226:0.226) (0.116:0.116:0.116))
+    (IOPATH B X (0.244:0.244:0.244) (0.176:0.176:0.176))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__xnor2_4")
+  (INSTANCE _4_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.176:0.191:0.207) (0.200:0.202:0.204))
+    (IOPATH A Y (0.295:0.297:0.298) (0.129:0.147:0.165))
+    (IOPATH B Y (0.195:0.196:0.198) (0.173:0.179:0.186))
+    (IOPATH B Y (0.260:0.265:0.270) (0.141:0.143:0.145))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__buf_1")
+  (INSTANCE input1)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.129:0.129:0.129) (0.102:0.102:0.102))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__buf_1")
+  (INSTANCE input2)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.132:0.132:0.132) (0.103:0.103:0.103))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__buf_1")
+  (INSTANCE input3)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.130:0.130:0.130) (0.102:0.102:0.102))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__buf_1")
+  (INSTANCE input4)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.128:0.128:0.128) (0.103:0.103:0.103))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__buf_2")
+  (INSTANCE output5)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.220:0.244:0.269) (0.202:0.208:0.214))
+   )
+  )
+ )
+)

@@ -1,0 +1,20 @@
+101. Printing statistics.
+
+=== even_parity ===
+
+   Number of wires:                  4
+   Number of wire bits:              7
+   Number of public wires:           2
+   Number of public wire bits:       5
+   Number of ports:                  2
+   Number of port bits:              5
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     sky130_fd_sc_hd__xnor2_2        2
+     sky130_fd_sc_hd__xor2_2         1
+
+   Chip area for module '\even_parity': 48.796800
+     of which used for sequential elements: 0.000000 (0.00%)
+

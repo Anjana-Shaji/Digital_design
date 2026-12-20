@@ -1,0 +1,27 @@
+digraph "even_parity" {
+label="even_parity";
+rankdir="LR";
+remincross=true;
+n4 [ shape=octagon, label="out", color="black", fontcolor="black"];
+n5 [ shape=octagon, label="a", color="black", fontcolor="black"];
+c9 [ shape=record, label="{{<p6> A|<p7> B}|$3\n$xor|{<p8> Y}}",  ];
+x0 [ shape=record, style=rounded, label="<s0> 3:3 - 0:0 ", color="black", fontcolor="black" ];
+x0:e -> c9:p7:w [arrowhead=odiamond, arrowtail=odiamond, dir=both, color="black", fontcolor="black", label=""];
+c10 [ shape=record, label="{{<p6> A|<p7> B}|$2\n$xor|{<p8> Y}}",  ];
+x1 [ shape=record, style=rounded, label="<s0> 2:2 - 0:0 ", color="black", fontcolor="black" ];
+x1:e -> c10:p7:w [arrowhead=odiamond, arrowtail=odiamond, dir=both, color="black", fontcolor="black", label=""];
+c11 [ shape=record, label="{{<p6> A|<p7> B}|$1\n$xor|{<p8> Y}}",  ];
+x2 [ shape=record, style=rounded, label="<s0> 1:1 - 0:0 ", color="black", fontcolor="black" ];
+x2:e -> c11:p7:w [arrowhead=odiamond, arrowtail=odiamond, dir=both, color="black", fontcolor="black", label=""];
+x3 [ shape=record, style=rounded, label="<s0> 0:0 - 0:0 ", color="black", fontcolor="black" ];
+x3:e -> c11:p6:w [arrowhead=odiamond, arrowtail=odiamond, dir=both, color="black", fontcolor="black", label=""];
+x4 [shape=point, ];
+c9:p8:e -> x4:w [color="black", fontcolor="black", label=""];
+c10:p8:e -> c9:p6:w [color="black", fontcolor="black", label=""];
+c11:p8:e -> c10:p6:w [color="black", fontcolor="black", label=""];
+x4:e -> n4:w [color="black", fontcolor="black", label=""];
+n5:e -> x0:s0:w [color="black", fontcolor="black", label=""];
+n5:e -> x1:s0:w [color="black", fontcolor="black", label=""];
+n5:e -> x2:s0:w [color="black", fontcolor="black", label=""];
+n5:e -> x3:s0:w [color="black", fontcolor="black", label=""];
+}

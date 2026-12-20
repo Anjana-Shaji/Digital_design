@@ -1,0 +1,31 @@
+{
+    "nl": "/home/anjanashaji2001/designs/even_parity_generator/runs/RUN_2026-12-18_16-58-57/06-yosys-synthesis/even_parity.nl.v",
+    "pnl": null,
+    "pnl-sdf-friendly": null,
+    "pnl-npc": null,
+    "def": null,
+    "lef": null,
+    "openroad-lef": null,
+    "odb": null,
+    "sdc": null,
+    "sdf": null,
+    "spef": null,
+    "lib": null,
+    "spice": null,
+    "mag": null,
+    "gds": null,
+    "mag_gds": null,
+    "klayout_gds": null,
+    "json_h": "/home/anjanashaji2001/designs/even_parity_generator/runs/RUN_2026-12-18_16-58-57/05-yosys-jsonheader/even_parity.h.json",
+    "vh": null,
+    "metrics": {
+        "design__lint_error__count": 0,
+        "design__lint_timing_construct__count": 0,
+        "design__lint_warning__count": 0,
+        "design__inferred_latch__count": 0,
+        "design__instance__count": 3,
+        "design__instance__area": 48.7968,
+        "design__instance_unmapped__count": 0,
+        "synthesis__check_error__count": 0
+    }
+}

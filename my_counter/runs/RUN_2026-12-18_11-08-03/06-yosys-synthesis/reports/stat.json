@@ -1,0 +1,55 @@
+{
+   "creator": "Yosys 0.46 (git sha1 e97731b9dda91fa5fa53ed87df7c34163ba59a41, clang++ 17.0.6 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/anjanashaji2001/designs/my_counter/runs/RUN_2026-12-18_11-08-03/tmp/c5de56e9d5854004a048036a34e6d8e5.lib ",
+   "modules": {
+      "\\counter": {
+         "num_wires":         18,
+         "num_wire_bits":     25,
+         "num_pub_wires":     3,
+         "num_pub_wire_bits": 10,
+         "num_ports":         3,
+         "num_port_bits":     10,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         23,
+         "area":              356.592000,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a21oi_2": 2,
+            "sky130_fd_sc_hd__and3_2": 4,
+            "sky130_fd_sc_hd__dfrtp_2": 8,
+            "sky130_fd_sc_hd__inv_2": 1,
+            "sky130_fd_sc_hd__nand2_2": 1,
+            "sky130_fd_sc_hd__nor2_2": 2,
+            "sky130_fd_sc_hd__o2bb2a_2": 1,
+            "sky130_fd_sc_hd__xnor2_2": 1,
+            "sky130_fd_sc_hd__xor2_2": 3
+         }
+      }
+   },
+      "design": {
+         "num_wires":         18,
+         "num_wire_bits":     25,
+         "num_pub_wires":     3,
+         "num_pub_wire_bits": 10,
+         "num_ports":         3,
+         "num_port_bits":     10,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         23,
+         "area":              356.592000,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a21oi_2": 2,
+            "sky130_fd_sc_hd__and3_2": 4,
+            "sky130_fd_sc_hd__dfrtp_2": 8,
+            "sky130_fd_sc_hd__inv_2": 1,
+            "sky130_fd_sc_hd__nand2_2": 1,
+            "sky130_fd_sc_hd__nor2_2": 2,
+            "sky130_fd_sc_hd__o2bb2a_2": 1,
+            "sky130_fd_sc_hd__xnor2_2": 1,
+            "sky130_fd_sc_hd__xor2_2": 3
+         }
+      }
+}
+

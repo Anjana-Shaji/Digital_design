@@ -1,0 +1,47 @@
+
+===========================================================================
+report_checks -path_delay min (Hold)
+============================================================================
+======================= max_ff_n40C_1v95 Corner ===================================
+
+Startpoint: a[0] (input port clocked by __VIRTUAL_CLK__)
+Endpoint: out (output port clocked by __VIRTUAL_CLK__)
+Path Group: __VIRTUAL_CLK__
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                      0.000000    0.000000    0.000000   clock __VIRTUAL_CLK__ (rise edge)
+                                  0.000000    0.000000   clock network delay (ideal)
+                                  2.000000    2.000000 ^ input external delay
+     1    0.002918    0.014340    0.007590    2.007590 ^ a[0] (in)
+                                                         a[0] (net)
+                      0.014341    0.000000    2.007590 ^ input1/A (sky130_fd_sc_hd__buf_1)
+     1    0.009949    0.092142    0.089526    2.097116 ^ input1/X (sky130_fd_sc_hd__buf_1)
+                                                         net1 (net)
+                      0.092147    0.000572    2.097688 ^ _3_/B (sky130_fd_sc_hd__xor2_2)
+     1    0.015910    0.043514    0.068227    2.165915 v _3_/X (sky130_fd_sc_hd__xor2_2)
+                                                         _1_ (net)
+                      0.043559    0.001249    2.167164 v _4_/B (sky130_fd_sc_hd__xnor2_4)
+     1    0.033589    0.066830    0.117680    2.284845 v _4_/Y (sky130_fd_sc_hd__xnor2_4)
+                                                         net5 (net)
+                      0.067606    0.005645    2.290489 v output5/A (sky130_fd_sc_hd__buf_2)
+     1    0.033967    0.062378    0.131320    2.421809 v output5/X (sky130_fd_sc_hd__buf_2)
+                                                         out (net)
+                      0.062428    0.001585    2.423394 v out (out)
+                                              2.423394   data arrival time
+
+                      0.000000    0.000000    0.000000   clock __VIRTUAL_CLK__ (rise edge)
+                                  0.000000    0.000000   clock network delay (ideal)
+                                  0.250000    0.250000   clock uncertainty
+                                  0.000000    0.250000   clock reconvergence pessimism
+                                 -2.000000   -1.750000   output external delay
+                                             -1.750000   data required time
+---------------------------------------------------------------------------------------------
+                                             -1.750000   data required time
+                                             -2.423394   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.173394   slack (MET)
+
+
+
